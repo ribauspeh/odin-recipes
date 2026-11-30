@@ -1,0 +1,1 @@
+I create a new shiny site for my Odin Project journey!
